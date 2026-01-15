@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Bravilo AI Integration</title>
+    <!-- Odoo incluye Bootstrap 4/5 en el backend, usaremos clases estándar -->
+    <style>
+        .bravilo-title { color: #2C3E50; font-weight: bold; }
+        .bravilo-section { padding: 40px 0; }
+        .bravilo-card { border: 1px solid #eee; border-radius: 8px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); height: 100%; }
+        .bravilo-icon { font-size: 3rem; color: #714B67; margin-bottom: 20px; }
+        .bravilo-step { background: #f8f9fa; border-left: 4px solid #714B67; padding: 15px; margin-bottom: 15px; }
+        .text-purple { color: #714B67; }
+        .bg-purple { background-color: #714B67; color: white; }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    
+    <!-- HERO SECTION -->
+    <section class="container bravilo-section text-center">
+        <div class="row justify-content-center">
+            <div class="col-md-10">
+                <i class="fas fa-robot bravilo-icon"></i>
+                <h1 class="display-4 bravilo-title">Conecta Odoo con Inteligencia Artificial</h1>
+                <p class="lead text-muted mt-3">
+                    Bravilo integra tus productos, inventario y CRM con agentes de IA autónomos que atienden a tus clientes en WhatsApp, Instagram y Web las 24 horas.
+                </p>
+                <hr class="my-5">
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="container bravilo-section">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="bravilo-card text-center">
+                    <i class="fas fa-boxes bravilo-icon"></i>
+                    <h4>Consulta de Stock Real</h4>
+                    <p>La IA consulta directamente tu inventario de Odoo. Nunca más vendas productos sin stock o pierdas ventas por no responder a tiempo.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="bravilo-card text-center">
+                    <i class="fas fa-user-plus bravilo-icon"></i>
+                    <h4>CRM Automatizado</h4>
+                    <p>Cada nueva conversación en el chat crea automáticamente una Iniciativa (Lead) en Odoo CRM, capturando datos del cliente como teléfono y nombre.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="bravilo-card text-center">
+                    <i class="fas fa-file-invoice-dollar bravilo-icon"></i>
+                    <h4>Ventas 24/7</h4>
+                    <p>Convierte conversaciones en Pedidos de Venta. El agente puede guiar al cliente y dejar el presupuesto listo en Odoo para tu confirmación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA / SETUP -->
+    <section class="container bravilo-section bg-light rounded">
+        <h2 class="text-center mb-5 bravilo-title">Configuración en 3 Minutos</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                
+                <div class="bravilo-step">
+                    <h5 class="font-weight-bold">Paso 1: Generar API Key en Odoo</h5>
+                    <p>Ve a tu perfil de usuario (esquina superior derecha) -> <strong>Preferencias</strong> -> Pestaña <strong>Seguridad de la Cuenta</strong> -> <strong>Nueva Clave API</strong>.</p>
+                    <p class="small text-muted">Dale un nombre descriptivo como "Bravilo Agent". Guarda la clave secreta que Odoo te mostrará.</p>
+                </div>
+
+                <div class="bravilo-step">
+                    <h5 class="font-weight-bold">Paso 2: Configurar en Bravilo</h5>
+                    <p>Ingresa a tu dashboard de Bravilo, selecciona tu Agente y ve a <strong>Integraciones</strong> -> <strong>Odoo</strong>.</p>
+                </div>
+
+                <div class="bravilo-step">
+                    <h5 class="font-weight-bold">Paso 3: Conectar</h5>
+                    <p>Ingresa la URL de tu Odoo, el nombre de la base de datos, tu email y la API Key generada en el paso anterior.</p>
+                </div>
+
+                <div class="alert alert-info mt-4">
+                    <i class="fas fa-info-circle mr-2"></i>
+                    <strong>Nota:</strong> No necesitas instalar nada más complejo. Bravilo utiliza la API XML-RPC nativa de Odoo, este módulo sirve como certificación de compatibilidad y documentación.
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container bravilo-section text-center">
+        <h3 class="mb-4">¿Aún no tienes cuenta en Bravilo?</h3>
+        <a href="https://www.bravilo.com" target="_blank" class="btn btn-primary btn-lg shadow" style="background-color: #714B67; border: none; padding: 15px 40px; border-radius: 50px;">
+            <i class="fas fa-rocket mr-2"></i> Crear Agente de IA Gratis
+        </a>
+    </section>
+
+</body>
+</html>
