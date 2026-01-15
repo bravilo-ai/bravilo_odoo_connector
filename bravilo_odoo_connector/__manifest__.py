@@ -33,9 +33,7 @@
     'website': "https://www.braviloai.com",
     'category': 'Sales/CRM',
     'version': '18.0.1.0.0',
-    'license': 'OPL-1',  # Odoo Proprietary License v1.0
-    'price': 49.00,
-    'currency': 'USD',
+    'license': 'LGPL-3',
     'support': 'lucho@bravilo.com',
 
     # Dependencias: Módulos necesarios para que este funcione
