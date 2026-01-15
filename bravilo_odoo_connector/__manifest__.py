@@ -21,7 +21,7 @@
         *   Integración Plug & Play con Bravilo SaaS.
         *   Seguridad mediante API Keys nativas de Odoo.
         *   Documentación integrada para la configuración.
-        *   Compatible totalmente con Odoo 19 Edición Community y Enterprise.
+        *   Compatible totalmente con Odoo 18 Edición Community y Enterprise.
         
         ¿Qué es Bravilo?
         ----------------
@@ -30,7 +30,7 @@
         directamente a los datos de tu negocio.
     """,
     'author': "Bravilo Inc.",
-    'website': "https://www.bravilo.com",
+    'website': "https://www.braviloai.com",
     'category': 'Sales/CRM',
     'version': '18.0.1.0.0',
     'license': 'OPL-1',  # Odoo Proprietary License v1.0
