@@ -32,7 +32,7 @@
     'author': "Bravilo Inc.",
     'website': "https://www.bravilo.com",
     'category': 'Sales/CRM',
-    'version': '19.0.1.0.0',
+    'version': '18.0.1.0.0',
     'license': 'OPL-1',  # Odoo Proprietary License v1.0
     'price': 49.00,
     'currency': 'USD',
